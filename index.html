@@ -69,12 +69,34 @@
     .content-three {
       margin: 0 20px; /* This adjusts side margins on smaller screens */
     }
-  
+  image-container {
+            position: relative;
+            width: 300px;
+        }
+ 
+       .image-container img {
+            width: 100%;
+            height: auto;
+        }
+ 
+       .image-title {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 10px;
+            box-sizing: border-box;
+        }
 </style>
 
 </head>
 <body>
-
+ <div class="image-container">
+        <img src="https://tools.paintmaps.com/og_image/map_cropping/3-1360698697-1.jpeg" alt="Ayrshire Map">
+        <span class="image-title">Ayrshire's Academic Attainment: The county's kids are falling behind</span>
+    </div>
 
   <div class="top-bar">
     <h1> Ayrshire's Academic Attainment: The county's kids are falling behind</h1>

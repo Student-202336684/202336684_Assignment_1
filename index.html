@@ -1,13 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Student_202336684_1  </title> 
 <title>Student_202336684_1</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+ iframe { vertical-align:bottom; } 
   :root {
     --bg: #eef3f3;
     --paper: #ffffff;
@@ -34,7 +34,9 @@
   *, *::before, *::after { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
   body {
+    background-color: #f0f5f5; 
     margin: 0;
+    font-family: 'Times New Roman';
     background: var(--bg);
     color: var(--ink);
     font-family: var(--serif);
@@ -42,12 +44,62 @@
   }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
+  .top-bar {
+    width: 100%;
+    background-color: #e1eaea; 
+    color: #ffffff;           
+    padding: 50px;
+    box-sizing: border-box;
+    text-align: center;
   /* Reading progress */
   #progress {
     position: fixed; top: 0; left: 0; height: 4px; width: 0;
     background: var(--accent); z-index: 100;
   }
 
+  .top-bar h1 {
+    color: #222b2b;
+    font-family: 'Times New Roman';
+    font-size: 22px;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  .main-content {
+    background-color: #ffffff; 
+    margin: 0 100px;           
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+    box-sizing: border-box;
+  }
+
+  .content-two {
+        background-color: #ffffff; 
+    margin: 0 100px;           
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+    box-sizing: border-box;
+  }
+
+  .content-three {
+        background-color: #ffffff; 
+    margin: 0 100px;           
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+    box-sizing: border-box;
+  }
+  .content-four {
+        background-color: #ffffff; 
+    margin: 0 100px;           
+    min-height: calc(100vh - 70px);
+    padding: 30px;
+    box-sizing: border-box;
+  }
+  
+  @media (max-width: 900px) {
+    .main-content {
+      margin: 0 20px; 
+    }
   /* Toolbar */
   .toolbar {
     position: sticky; top: 0; z-index: 90;
@@ -72,6 +124,10 @@
   }
   .btn:hover { border-color: var(--accent); background: var(--bg); }
 
+   @media (max-width: 900px) {
+    .content-two {
+      margin: 0 20px; 
+    }
   /* Header */
   .masthead { background: var(--paper); border-bottom: 1px solid var(--rule); }
   .masthead-inner { max-width: 860px; margin: 0 auto; padding: 4rem 1.5rem 2.75rem; }
@@ -91,6 +147,14 @@
   }
   .byline strong { color: var(--ink); font-weight: 600; }
 
+   @media (max-width: 900px) {
+    .content-three {
+      margin: 0 20px; 
+    }
+       @media (max-width: 900px) {
+    .content-four {
+      margin: 0 20px; 
+    }
   /* Hero */
   .hero { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem 0; }
   .hero img { width: 100%; height: auto; display: block; border-radius: 4px; background: var(--rule); }
@@ -99,6 +163,7 @@
     padding-top: .65rem;
   }
 
+        }
   /* Layout */
   .layout {
     max-width: 1120px; margin: 0 auto; padding: 2.5rem 1.5rem 5rem;
@@ -131,6 +196,14 @@
   }
   #intro > p:first-child::first-line { font-weight: 600; }
 
+      .hero { max-width: 960px; margin: 0 auto 2rem; }
+.hero img { width: 100%; height: auto; display: block; }
+.hero figcaption {
+  font: 0.85rem/1.4 system-ui, sans-serif;
+  color: var(--muted);
+  padding: 0.5rem 1.5rem 0;
+}
+</style>
   /* Iframes: markup untouched, only presentation */
   iframe {
     display: block; vertical-align: bottom;
@@ -167,16 +240,25 @@
 </style>
 </head>
 <body>
+ <div class="top-bar">
+    <h1> Ayrshire's Academic Attainment: The county's kids are falling behind</h1>
+ </div> 
+  <div class = "main-content"> 
 <div id="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
 
 <div class="toolbar">
   <div class="toolbar-inner">
     <span class="toolbar-title">Ayrshire's Academic Attainment</span>
+    <div class="controls">
+      <button class="btn" id="smaller" aria-label="Decrease text size">A−</button>
+      <button class="btn" id="larger" aria-label="Increase text size">A+</button>
       <button class="btn" id="theme" aria-label="Switch between light and dark mode" aria-pressed="false">Dark</button>
     </div>
   </div>
 </div>
 
+ <figure class="hero">
+  <img src="https://www.thescottishsun.co.uk/wp-content/uploads/sites/2/2025/08/crop-15169772.jpg?quality=90&strip=all" alt=" alt="Pupils in a school corridor">
 <header class="masthead">
   <div class="masthead-inner">
     <h1>Ayrshire's Academic Attainment: The county's kids are falling behind</h1>
@@ -184,8 +266,9 @@
     <p class="standfirst">Scotland's attainment gap is narrowing, but secondary schools in North and East Ayrshire still sit near the bottom of national rankings.</p>
     <!-- Replace the name and date below -->
     <div class="byline">
-      <span>By <strong>Student 202336684</strong></span
-      <time datetime="2025-12-01">6 December 2025</time>
+      <span>By <strong>Your Name</strong></span>
+      <span>Student 202336684</span>
+      <time datetime="2025-12-06">6 December 2025</time>
     </div>
   </div>
 </header>
@@ -194,12 +277,41 @@
   <img src="https://www.thescottishsun.co.uk/wp-content/uploads/sites/2/2025/08/crop-15169772.jpg?quality=90&strip=all" alt="Pupils in a school corridor">
   <figcaption>Ayrshire's secondary schools have lagged national averages.</figcaption>
 </figure>
+    
+</div> 
+ 
+  <div class ="content-four"> 
+    <p> Scotland’s educational attainment gap has been making steady process in narrowing in recent years. However, Ayrshire is still falling behind the national curve, with the county’s secondary schools producing lower academic attainment levels than most.  </p>
+    <p>The Scottish Government has been tacking the attainment gap since 2015. The attainment gap refers to the differences in educational outcomes between the most and least affluent areas of Scotland, considering literacy and numeracy rates, and school leaver destinations. The Scottish Attainment Challenge, conducted by the Scottish Government, has been seeking to improve educational outcomes for children and young people. The programme has received over £1.7 billion in funding since its establishment, </p>
+    <p>However, Ayrshire, in the West of Scotland, has continued to face consistent lower educational attainment compared to many other Scottish counties.  </p>
+  </div>
 
+  
+<div class = "content-three"> 
+  <h1> Education in Ayrshire: The Current Image </h1>
+ <p> Ayrshire is divided into three local authorities: East Ayrshire, North Ayrshire, and South Ayrshire; with a total of 24 secondary schools. Across all authorities, education continues to struggle. </p>
+<p> The Times annual Secondary School League Tables, ranking schools by Highers achieved grades A – C, and five or more National 5s, encompasses all public secondary schools in the country. Between 2018 and 2025, just three Ayrshire secondaries made appearances in the top 50. Of the three, none of the schools were based in East Ayrshire. As of 2025, Ayrshire secondary schools have an average placement of 209, with four East Ayrshire academies falling within the bottom 20 schools, highlighting major education disparities. </p>  
+<iframe title="Scotland's Education Landscape" aria-label="Range Plot" id="datawrapper-chart-2TJ51" src="https://datawrapper.dwcdn.net/2TJ51/1/" scrolling="no" frameborder="0" style="border: none;" width="600" height="737" data-external="1"></iframe>
+<p>These disparities are exemplified further within Ayrshire; South Ayrshire has consistently performed better over the other authorities, whilst North Ayrshire and East Ayrshire were amongst the top 10 most deprived areas by education.  </p>
 <div class="layout">
   <nav class="toc" aria-label="Article sections" id="toc"></nav>
 
+</div>
+<div class = "content-four">
+<iframe title="Ayrshire's Attainment Landscape" aria-label="Line chart" id="datawrapper-chart-O4SQG" src="https://datawrapper.dwcdn.net/O4SQG/3/" scrolling="no" frameborder="0" style="border: none;" width="600" height="460" data-external="1"></iframe>
+<p>So why is Ayrshire, particularly the north and east factions, falling behind? Ayrshire’s underperformance has been attributed to numerous potential reasons, with poverty and deprivation believed to be the greatest factor. </p>
+  <p> The Scottish Index of Multiple Deprivation (SIMD) measuring deprivation throughout Scotland’s local authorities taking into account health, employment, access to services, income, housing, and crime. By this index, North Ayrshire ranked as the third most deprived area across the entire country, with East Ayrshire following closely behind in 7th. </p>
+<iframe title="Scotland's Most Deprived Zones" aria-label="Choropleth map" id="datawrapper-chart-EIwLo" src="https://datawrapper.dwcdn.net/EIwLo/1/" scrolling="no" frameborder="0" style="border: none;" width="600" height="852" data-external="1"></iframe>
+  <p> There are numerous socio-economic issues within Ayrshire’s local authorities. 42.7% of East Ayrshire’s population live within the top three most deprived deciles. As of 2025, 16.7% of children in East Ayrshire were living in poverty, a figure greater than the national average of 14.8%. North Ayrshire also found itself in a similar socio-economic situation,  </p> 
+<p> This presents numerous barriers to academic attainment including less access to suitable educational resources, an increased likelihood of school absences, and greater stress from home issues such as financial strain. Those living within areas of greater deprivation are less likely to pursue further education, and when they do so, are often more likely to drop out due to financial issues, presenting greater restrictions to many careers, with the potential of continuing the cycle of poverty.  </p>
+<p> Looking at the percentage of the local authority population living within the 20% most deprived areas, North Ayrshire ranked third highest with 41%, following close to Glasgow City and Inverclyde scoring 43% respectively.  </p> 
+
+<iframe title="The Most Deprived Students" aria-label="Column Chart" id="datawrapper-chart-xFY0A" src="https://datawrapper.dwcdn.net/xFY0A/1/" scrolling="no" frameborder="0" style="border: none;" width="600" height="453" data-external="1"> align="right"</iframe>
+<p> Despite the greater levels of deprivation, Ayrshire’s schools are not necessarily underfunded. For the 2023/24 academic year, local authority average gross expenditure per secondary school pupil stood at £9,890 for North Ayrshire and £9,003 for East Ayrshire. In fact, both authorities boosted figures greater than that of Renfrewshire, with spend of £8,859, and City of Edinburgh at £8,524. The Pupil Equity Fund, devised by the Scottish Government, is responsible for allocating funds efficiently towards schools with the aim of closing the poverty-related attainment gap.  </p>
+<p> Whilst the funding remains adequate, ensuring schools can provide sufficient learning resources and equal educational opportunities, attendance within Ayrshire’s schools is poor. For the 2024-25 academic year, East Ayrshire had the lowest overall secondary school attendance in the country with just 85.7%. North Ayrshire scored fourth lowest with an attendance rate of just 86.7%, with both areas falling short of the national average. Neither authority within Ayrshire surpassed the average of 88.4% attendance, with South Ayrshire matching it exact. </p>
   <main class="article" id="article">
 
+</div>
     <section id="intro" data-title="Introduction">
       <p>Scotland’s educational attainment gap has been making steady process in narrowing in recent years. However, Ayrshire is still falling behind the national curve, with the county’s secondary schools producing lower academic attainment levels than most.  </p>
       <p>The Scottish Government has been tacking the attainment gap since 2015. The attainment gap refers to the differences in educational outcomes between the most and least affluent areas of Scotland, considering literacy and numeracy rates, and school leaver destinations. The Scottish Attainment Challenge, conducted by the Scottish Government, has been seeking to improve educational outcomes for children and young people. The programme has received over £1.7 billion in funding since its establishment, </p>
@@ -226,16 +338,13 @@
       <iframe title="The Most Deprived Students" aria-label="Column Chart" id="datawrapper-chart-xFY0A" src="https://datawrapper.dwcdn.net/xFY0A/1/" scrolling="no" frameborder="0" style="border: none;" width="600" height="453" data-external="1"> align="right"</iframe>
     </section>
 
+<div> 
     <section id="funding" data-title="Funding and attendance">
-      <h2>Funding and Attendance:</h2>
+      <h2>Funding is not the problem; attendance is</h2>
       <p> Despite the greater levels of deprivation, Ayrshire’s schools are not necessarily underfunded. For the 2023/24 academic year, local authority average gross expenditure per secondary school pupil stood at £9,890 for North Ayrshire and £9,003 for East Ayrshire. In fact, both authorities boosted figures greater than that of Renfrewshire, with spend of £8,859, and City of Edinburgh at £8,524. The Pupil Equity Fund, devised by the Scottish Government, is responsible for allocating funds efficiently towards schools with the aim of closing the poverty-related attainment gap.  </p>
       <p> Whilst the funding remains adequate, ensuring schools can provide sufficient learning resources and equal educational opportunities, attendance within Ayrshire’s schools is poor. For the 2024-25 academic year, East Ayrshire had the lowest overall secondary school attendance in the country with just 85.7%. North Ayrshire scored fourth lowest with an attendance rate of just 86.7%, with both areas falling short of the national average. Neither authority within Ayrshire surpassed the average of 88.4% attendance, with South Ayrshire matching it exact. </p>
     </section>
 
-
-    <section id= "The Impact" data -title="The Impact"> 
-      <h2>The Impact</h2>
-      <p> Education is arguably one of the greatest privileges in the world. Approximately 250 million children across the globe don't have acess to formal education, according to UNESCO. </p>
   </main>
 </div>
 
